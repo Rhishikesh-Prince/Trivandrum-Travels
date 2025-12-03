@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trivandrum Travels - Taxi Booking</title>
+    <!-- Load Tailwind CSS for the forth-sec -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- bootsrap (kept for layout consistency) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- text -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Owl Carousel CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+
+    <!-- css -->
+    <link rel="stylesheet" href="styles/css/cab-booking.css">
+</head>
+<body>
+<header>
+    <div class="navbar-wrapper py-3 d-flex justify-content-center">
+        <nav class="navbar-box">
+            <!-- LEFT MENU ICON (only mobile) -->
+            <button class="menu-toggle d-lg-none" id="menuBtn">☰</button>
+            <!-- LOGO -->
+            <div class="logo">LOGO</div>
+            <!-- DESKTOP NAV LINKS -->
+            <ul class="nav-links d-none d-lg-flex">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="cab-booking.html">Book a Cab</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <!-- DESKTOP BUTTON -->
+            <a href="#" class="book-btn d-none d-lg-flex">
+                <i class="bi bi-taxi-front-fill"></i> Book A Taxi
+            </a>
+            <!-- MOBILE SMALL BUTTON -->
+            <a href="#" class="book-btn-mobile d-lg-none">
+                <i class="bi bi-taxi-front-fill"></i>
+            </a>
+        </nav>
+    </div>
+    <!-- MOBILE DROPDOWN -->
+    <div class="mobile-menu d-lg-none" id="mobileMenu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="cab-booking.html">Book a Cab</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+    </div>
+</header>
+        <section class="first-section">
+        <section class="booking-section">
+            <div class="booking-card">
+                <h3>Book Your Ride</h3>
+                <div class="row g-4">
+                    <!-- Pickup -->
+                    <div class="col-md-6">
+                        <label>Pick Up Location</label>
+                        <div class="input-box">
+                            <input type="text" placeholder="Sydney NSW, Australia">
+                            <i class="bi bi-geo-alt icon"></i>
+                        </div>
+                    </div>
+                    <!-- Dropoff -->
+                    <div class="col-md-6">
+                        <label>Drop Off Location</label>
+                        <div class="input-box">
+                            <input type="text" placeholder="Sydney Olympic Park NSW, Australia">
+                            <i class="bi bi-geo-alt icon"></i>
+                        </div>
+                    </div>
+                    <!-- Date -->
+                    <div class="col-md-4">
+                        <label>Date & Time</label>
+                        <div class="input-box">
+                            <input type="datetime-local">
+                            <i class="bi bi-calendar-date icon"></i>
+                        </div>
+                    </div>
+                    <!-- Passengers -->
+                    <div class="col-md-4">
+                        <label>Passengers</label>
+                        <div class="input-box">
+                            <input type="number" min="1" value="1">
+                            <i class="bi bi-person icon"></i>
+                        </div>
+                    </div>
+                    <!-- Button -->
+                    <div class="col-md-4 d-flex align-items-end">
+                        <button class="book-btn-full">Book Taxi Now</button>
+                    </div>
+                </div>
+            </div> 
+        </section>
+    </section>
+
+
+
+
+<footer class="main-footer">
+
+
+    <div class="footer-bottom">
+        <div class="footer-content">
+            <div class="footer-logo">LOGO</div>
+
+            <div class="footer-links-social">
+                <nav class="footer-nav">
+                    <a href="#">About US</a>
+                    <span class="pipe">|</span>
+                    <a href="#">Tour packages</a>
+                    <span class="pipe">|</span>
+                    <a href="#">Tour packages</a>
+                    <span class="pipe">|</span>
+                    <a href="#">Contact Us</a>
+                </nav>
+
+                <div class="social-icons">
+                    <a href="#" class="social-icon facebook" aria-label="Facebook">F</a>
+                    <a href="#" class="social-icon twitter" aria-label="Twitter">t</a>
+                    <a href="#" class="social-icon linkedin" aria-label="LinkedIn">in</a>
+                    <a href="#" class="social-icon instagram" aria-label="Instagram">o</a>
+                </div>
+            </div>
+
+            <hr class="footer-separator">
+
+            <div class="footer-copyright-policy">
+                <p class="copyright-text">Travelling! Copyright © 2025. All Rights Reserved.</p>
+                <a href="#" class="privacy-policy">privacy policy</a>
+            </div>
+        </div>
+    </div>
+
+</footer>
+
+
+
+</section>
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- Owl Carousel JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+<!-- Bootstrap -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Your Custom JS -->
+<script src="styles/js/cab-booking.js"></script>
+
+    
+</body>
+</html>
+
+
+
+
+
+
+
+
+

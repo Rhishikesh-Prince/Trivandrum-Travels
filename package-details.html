@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trivandrum Travels - Taxi Booking</title>
+    <!-- Load Tailwind CSS for the forth-sec -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- bootsrap (kept for layout consistency) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- text -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Owl Carousel CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+
+    <!-- css -->
+    <link rel="stylesheet" href="styles/css/package-details.css">
+</head>
+<body>
+<header>
+    <div class="navbar-wrapper py-3 d-flex justify-content-center">
+        <nav class="navbar-box">
+            <!-- LEFT MENU ICON (only mobile) -->
+            <button class="menu-toggle d-lg-none" id="menuBtn">☰</button>
+            <!-- LOGO -->
+            <div class="logo">LOGO</div>
+            <!-- DESKTOP NAV LINKS -->
+            <ul class="nav-links d-none d-lg-flex">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="cab-booking.html">Book a Cab</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <!-- DESKTOP BUTTON -->
+            <a href="#" class="book-btn d-none d-lg-flex">
+                <i class="bi bi-taxi-front-fill"></i> Book A Taxi
+            </a>
+            <!-- MOBILE SMALL BUTTON -->
+            <a href="#" class="book-btn-mobile d-lg-none">
+                <i class="bi bi-taxi-front-fill"></i>
+            </a>
+        </nav>
+    </div>
+    <!-- MOBILE DROPDOWN -->
+    <div class="mobile-menu d-lg-none" id="mobileMenu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="cab-booking.html">Book a Cab</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+    </div>
+</header>
+
+
+<header class="package-header">
+        <h1>Thiruvananthapuram Cultural & Nature Tour</h1>
+        <p class="tagline">Two-Day Exclusive Package (Temples, History, and Coastal Beauty)</p>
+    </header>
+
+    <div class="package-container">
+
+
+
+        <section class="day-section">
+            <h2 class="day-title">🗓️ Day 1: Heritage & Art Exploration</h2>
+            
+            <div class="location-block">
+                <div class="location-image">
+                    <img src="images/padmana.jpg" alt="Padmanabhaswamy Temple">
+                </div>
+                <div class="location-details">
+                    <h3 class="location-name">Padmanabhaswamy Temple</h3>
+                    <p class="location-desc">A magnificent blend of Kerala and Dravidian architecture, this temple is dedicated to Lord Vishnu and is famous for its strict dress code and staggering wealth.</p>
+                </div>
+            </div>
+
+            <div class="location-block">
+                <div class="location-image">
+                    <img src="images/atukal.jpg" alt="Attukal Bhagavathy Temple">
+                </div>
+                <div class="location-details">
+                    <h3 class="location-name">Attukal Bhagavathi Temple</h3>
+                    <p class="location-desc">Known as the "Sabarimala of Women," this temple is famous for the annual Attukal Pongala festival, which holds a Guinness World Record for the largest annual gathering of women.</p>
+                </div>
+            </div>
+
+            <div class="location-block">
+                <div class="location-image">
+                    <img src="images/pazhavangadfi.jpg" alt="Pazhavangadi Ganesh Temple">
+                </div>
+                <div class="location-details">
+                    <h3 class="location-name">Pazhavangadi Ganesh Temple</h3>
+                    <p class="location-desc">A prominent Ganesha temple located near the East Fort, known for its tranquil atmosphere and unique poses of the idol.</p>
+                </div>
+            </div>
+            
+            <div class="location-block">
+                <div class="location-image">
+                    <img src="images/kanaku.jpg" alt="Kanakakunnu Palace">
+                </div>
+                <div class="location-details">
+                    <h3 class="location-name">Kanakakunnu Palace</h3>
+                    <p class="location-desc">A beautiful palace built in the Indo-Saracenic style, now a popular venue for cultural events and conferences, set amidst lush green lawns.</p>
+                </div>
+            </div>
+            
+            <div class="location-block">
+                <div class="location-image">
+                    <img src="images/zoo.jpg" alt="Trivandrum Zoo & Museum Complex">
+                </div>
+                <div class="location-details">
+                    <h3 class="location-name">Trivandrum Zoo, Napier Museum & Art Gallery</h3>
+                    <p class="location-desc">A combined cultural hub. The **Zoo** is one of the oldest in India. The **Napier Museum** showcases history and art, while the adjacent **Art Gallery** houses works by renowned artists like Raja Ravi Varma.</p>
+                </div>
+            </div>
+            
+            <div class="location-block">
+                <div class="location-image">
+                    <img src="images/planita.jpg" alt="Planetarium">
+                </div>
+                <div class="location-details">
+                    <h3 class="location-name">Priyadarshini Planetarium</h3>
+                    <p class="location-desc">An interactive experience offering fascinating shows on the universe, astronomy, and space exploration.</p>
+                </div>
+            </div>
+            
+            <div class="location-block">
+                <div class="location-image">
+                    <img src="images/shankumugambeach.jpg" alt="Shankumugham/Veli">
+                </div>
+                <div class="location-details">
+                    <h3 class="location-name">Shankumugham Beach / Veli Tourist Village</h3>
+                    <p class="location-desc">Concluding the day with a relaxing sunset. **Shankumugham** is famous for the Jalakanyaka (Mermaid) statue, while **Veli** is a popular lake and sea confluence point with boat rides and floating bridges.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="day-section">
+            <h2 class="day-title">🌊 Day 2: Royal History & Southern Coastline</h2>
+
+            <div class="location-block">
+                <div class="location-image">
+                    <img src="images/kuthira.jpg" alt="Kuthiramalika Palace">
+                </div>
+                <div class="location-details">
+                    <h3 class="location-name">Kuthiramalika Palace Museum</h3>
+                    <p class="location-desc">Also known as Puthen Malika, this palace was built by Swathi Thirunal Balarama Varma and is known for its beautiful wooden architecture and 122 carved wooden horses (Kuthiras).</p>
+                </div>
+            </div>
+            
+            <div class="location-block">
+                <div class="location-image">
+                    <img src="images/aazhimala.jpg" alt="Azhimala Temple">
+                </div>
+                <div class="location-details">
+                    <h3 class="location-name">Azhimala Siva Temple</h3>
+                    <p class="location-desc">A stunning coastal temple famous for its massive and dramatic granite statue of Lord Shiva (Gangadhareshwara) overlooking the Arabian Sea.</p>
+                </div>
+            </div>
+            
+            <div class="location-block">
+                <div class="location-image">
+                    <img src="images/chenkal.jpg" alt="Chenkal Temple">
+                </div>
+                <div class="location-details">
+                    <h3 class="location-name">Chenkal Maheswaram Temple</h3>
+                    <p class="location-desc">Home to the tallest Shivalinga in the state, this temple offers a unique spiritual experience and impressive architecture.</p>
+                </div>
+            </div>
+            
+            <div class="location-block">
+                <div class="location-image">
+                    <img src="images/poovar.png" alt="Poovar Backwaters">
+                </div>
+                <div class="location-details">
+                    <h3 class="location-name">Poovar Backwaters</h3>
+                    <p class="location-desc">Experience the tranquil confluence of the sea, river, and lake. Take a memorable boat ride through mangrove forests to reach the beautiful golden sand beach.</p>
+                </div>
+            </div>
+            
+            <div class="location-block">
+                <div class="location-image">
+                    <img src="images/light.jpg" alt="Vizhinjam Lighthouse & Aquarium">
+                </div>
+                <div class="location-details">
+                    <h3 class="location-name">Vizhinjam Lighthouse & Aquarium</h3>
+                    <p class="location-desc">Climb the **Lighthouse** for panoramic views of the coast. Visit the nearby **Aquarium** to explore diverse marine life, including coral and ornamental fish.</p>
+                </div>
+            </div>
+            
+            <div class="location-block">
+                <div class="location-image">
+                    <img src="images/spixes.jpg" alt="Kerala Spices & Handloom Shopping">
+                </div>
+                <div class="location-details">
+                    <h3 class="location-name">Kerala Spices & Handloom Shopping</h3>
+                    <p class="location-desc">A chance to purchase authentic local souvenirs, including world-famous Kerala spices, and fine hand-woven textiles.</p>
+                </div>
+            </div>
+
+        </section>
+                <section class="rate-section">
+            <h2>🚗 Package Vehicle Rates</h2>
+            <div class="rate-grid">
+                <div>Sedan</div> <div>₹6000</div>
+                <div>Ertiga</div> <div>₹7000</div>
+                <div>Innova Crysta</div> <div>₹9000</div>
+                <div>Tempo Traveller</div> <div>₹10000</div>
+                <div>Urbania</div> <div>₹12500</div>
+            </div>
+            <p class="inclusion-note"># All vehicle expenses are included (parking, toll, entry fees, etc.)</p>
+        </section>
+
+        <section class="booking-cta">
+            <a href="#" class="cta-button">Book This Two-Day Tour Now!</a>
+        </section>
+
+    </div>
+
+
+
+<footer class="main-footer">
+    
+
+    <div class="footer-bottom">
+        <div class="footer-content">
+            <div class="footer-logo">LOGO</div>
+
+            <div class="footer-links-social">
+                <nav class="footer-nav">
+                    <a href="#">About US</a>
+                    <span class="pipe">|</span>
+                    <a href="#">Tour packages</a>
+                    <span class="pipe">|</span>
+                    <a href="#">Tour packages</a>
+                    <span class="pipe">|</span>
+                    <a href="#">Contact Us</a>
+                </nav>
+
+                <div class="social-icons">
+                    <a href="#" class="social-icon facebook" aria-label="Facebook">F</a>
+                    <a href="#" class="social-icon twitter" aria-label="Twitter">t</a>
+                    <a href="#" class="social-icon linkedin" aria-label="LinkedIn">in</a>
+                    <a href="#" class="social-icon instagram" aria-label="Instagram">o</a>
+                </div>
+            </div>
+
+            <hr class="footer-separator">
+
+            <div class="footer-copyright-policy">
+                <p class="copyright-text">Travelling! Copyright © 2025. All Rights Reserved.</p>
+                <a href="#" class="privacy-policy">privacy policy</a>
+            </div>
+        </div>
+    </div>
+
+</footer>
+
+
+
+</section>
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- Owl Carousel JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+<!-- Bootstrap -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Your Custom JS -->
+<script src="styles/js/package-details.js"></script>
+
+    
+</body>
+</html>
+
+
+
+
+
+
+
+
+

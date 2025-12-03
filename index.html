@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trivandrum Travels - Taxi Booking</title>
+    <!-- Load Tailwind CSS for the forth-sec -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- bootsrap (kept for layout consistency) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- text -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Owl Carousel CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+
+    <!-- css -->
+    <link rel="stylesheet" href="styles/css/index.css">
+</head>
+<body>
+<header>
+    <div class="navbar-wrapper py-3 d-flex justify-content-center">
+        <nav class="navbar-box">
+            <!-- LEFT MENU ICON (only mobile) -->
+            <button class="menu-toggle d-lg-none" id="menuBtn">☰</button>
+            <!-- LOGO -->
+            <div class="logo">LOGO</div>
+            <!-- DESKTOP NAV LINKS -->
+            <ul class="nav-links d-none d-lg-flex">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="cab-booking.html">Book a Cab</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <!-- DESKTOP BUTTON -->
+            <a href="#" class="book-btn d-none d-lg-flex">
+                <i class="bi bi-taxi-front-fill"></i> Book A Taxi
+            </a>
+            <!-- MOBILE SMALL BUTTON -->
+            <a href="#" class="book-btn-mobile d-lg-none">
+                <i class="bi bi-taxi-front-fill"></i>
+            </a>
+        </nav>
+    </div>
+    <!-- MOBILE DROPDOWN -->
+    <div class="mobile-menu d-lg-none" id="mobileMenu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="cab-booking.html">Book a Cab</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+    </div>
+</header>
+<section class="home-page">
+    <!-- FIRST SECTION (Hero and Booking) -->
+    <section class="first-section">
+        <div class="first-sec-text">
+            <h5>Welcome to Trivandrum Travels</h5>
+            <h2>BOOK TAXI FOR YOUR RIDE</h2>
+            <p>Comfortable rides, expert drivers, and unforgettable tours all <br> at the best price.</p>
+        </div>
+        
+        <section class="booking-section">
+            <div class="booking-card">
+                <h3>Book Your Ride</h3>
+                <div class="row g-4">
+                    <!-- Pickup -->
+                    <div class="col-md-6">
+                        <label>Pick Up Location</label>
+                        <div class="input-box">
+                            <input type="text" placeholder="Sydney NSW, Australia">
+                            <i class="bi bi-geo-alt icon"></i>
+                        </div>
+                    </div>
+                    <!-- Dropoff -->
+                    <div class="col-md-6">
+                        <label>Drop Off Location</label>
+                        <div class="input-box">
+                            <input type="text" placeholder="Sydney Olympic Park NSW, Australia">
+                            <i class="bi bi-geo-alt icon"></i>
+                        </div>
+                    </div>
+                    <!-- Date -->
+                    <div class="col-md-4">
+                        <label>Date & Time</label>
+                        <div class="input-box">
+                            <input type="datetime-local">
+                            <i class="bi bi-calendar-date icon"></i>
+                        </div>
+                    </div>
+                    <!-- Passengers -->
+                    <div class="col-md-4">
+                        <label>Passengers</label>
+                        <div class="input-box">
+                            <input type="number" min="1" value="1">
+                            <i class="bi bi-person icon"></i>
+                        </div>
+                    </div>
+                    <!-- Button -->
+                    <div class="col-md-4 d-flex align-items-end">
+                        <button class="book-btn-full">Book Taxi Now</button>
+                    </div>
+                </div>
+            </div> 
+        </section>
+    </section>
+
+    <!-- SECOND SECTION (About Us) -->
+    <div class="second-sec">
+        <div class="second-sec-content">
+            <h2>Your Trusted Travel Partner</h2>
+            <p class="sec-para">
+                We are dedicated to delivering safe, comfortable, and affordable travel experiences that you can rely on.
+                Whether you need a quick, hassle-free city ride or a fully planned multi-day tour, our mission is to make
+                every journey smooth, enjoyable, and memorable.
+            </p>
+            <p class="sec-para">
+                With a team of experienced drivers, well-maintained vehicles, and a passion for customer satisfaction,
+                we ensure that every ride meets the highest standards of quality and safety. Our tour packages are
+                carefully designed to help you discover local culture, hidden gems, scenic destinations, and unforgettable
+                adventures—all at the best value.
+            </p>
+            <button class="learn-more-btn">Learn More →</button>
+        </div>
+    </div>
+    
+    <!-- THIRD SECTION (Owl Carousel for Cars) -->
+    <section class="third-sec">
+        <h2 class="third-title">Our Most Popular Taxi Cars</h2>
+        <div class="carousel-wrapper">
+            <!-- LEFT ARROW -->
+            <div class="carousel-nav left-nav" id="owl-prev"><i class="bi bi-chevron-left"></i></div>
+
+            <!-- OWL CAROUSEL -->
+            <div class="owl-carousel car-carousel">
+                <!-- Placeholder items -->
+                <div class="car-item">
+                    <img src="images/car1.png" alt="Car 1">
+                    <div class="car-info">
+                        <span class="text-gray-700"><i class="bi bi-car-front"></i> 4 Seater</span>
+                        <button>Book Now</button>
+                    </div>
+                </div>
+                <div class="car-item">
+                    <img src="images/car2.png" alt="Car 2">
+                    <div class="car-info">
+                        <span class="text-gray-700"><i class="bi bi-car-front"></i> 4 Seater</span>
+                        <button>Book Now</button>
+                    </div>
+                </div>
+                <div class="car-item">
+                    <img src="images/car3.png" alt="Car 3">
+                    <div class="car-info">
+                        <span class="text-gray-700"><i class="bi bi-car-front"></i> 4 Seater</span>
+                        <button>Book Now</button>
+                    </div>
+                </div>
+                <div class="car-item">
+                    <img src="images/car4.png" alt="Car 4">
+                    <div class="car-info">
+                        <span class="text-gray-700"><i class="bi bi-car-front"></i> 4 Seater</span>
+                        <button>Book Now</button>
+                    </div>
+                </div>
+                <div class="car-item">
+                    <img src="images/car1.png" alt="Car 1">
+                    <div class="car-info">
+                        <span class="text-gray-700"><i class="bi bi-car-front"></i> 4 Seater</span>
+                        <button>Book Now</button>
+                    </div>
+                </div>
+                <div class="car-item">
+                    <img src="images/car2.png" alt="Car 2">
+                    <div class="car-info">
+                        <span class="text-gray-700"><i class="bi bi-car-front"></i> 4 Seater</span>
+                        <button>Book Now</button>
+                    </div>
+                </div>
+                <div class="car-item">
+                    <img src="images/car3.png" alt="Car 3">
+                    <div class="car-info">
+                        <span class="text-gray-700"><i class="bi bi-car-front"></i> 4 Seater</span>
+                        <button>Book Now</button>
+                    </div>
+                </div>
+                <div class="car-item">
+                    <img src="images/car4.png" alt="Car 4">
+                    <div class="car-info">
+                        <span class="text-gray-700"><i class="bi bi-car-front"></i> 4 Seater</span>
+                        <button>Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT ARROW -->
+            <div class="carousel-nav right-nav" id="owl-next"><i class="bi bi-chevron-right"></i></div>
+        </div>
+    </section>
+
+    <!-- FOURTH SECTION (Arching Carousel for Destinations) -->
+    <section class="forth-sec">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-800 mb-4">Explore Popular Destinations</h2>
+            <p class="text-gray-600 max-w-2xl mx-auto">
+                Discover the most loved destinations chosen by our travelers. From scenic hill stations to vibrant city escapes, explore places that offer unforgettable experiences and perfect holiday moments.
+            </p>
+        </div>
+
+        <div id="arching-carousel" class="relative">
+            <!-- Carousel Track: Where the magic happens -->
+            <div id="carousel-track" class="carousel-track">
+                <!-- Slides will be inserted here by JavaScript -->
+            </div>
+
+            <!-- Navigation Dots: We rely on the parent's flex and the child's inline-block style -->
+            <div id="dot-container" class="flex justify-center items-center space-x-3 mt-12">
+                <!-- Dots will be inserted here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <div class="logo-slider">
+        <div class="logo-track">
+            <img src="images/paypal.png" alt="PayPal">
+            <img src="images/amazon.png" alt="Amazon">
+            <img src="images/asana.png" alt="Asana">
+            <img src="images/evernote.png" alt="Evernote">
+            <img src="images/adobe.png" alt="Adobe">
+
+            <!-- duplicate for seamless loop -->
+            <img src="images/paypal.png" alt="PayPal">
+            <img src="images/amazon.png" alt="Amazon">
+            <img src="images/asana.png" alt="Asana">
+            <img src="images/evernote.png" alt="Evernote">
+            <img src="images/adobe.png" alt="Adobe">
+        </div>
+    </div>
+
+    <!-- Fifth sec  -->
+
+    <section class="fifth">
+        <div class="overlay"></div>
+
+        <div class="fifth-content">
+            <h1>Unbeatable Deals<br>Await on Manali<br>Packages!</h1>
+
+            <a href="#" class="fifth-btn">Book Now</a>
+        </div>
+    </section>
+</section>
+
+<!-- pop up sec   -->
+
+<section class="scrolling-page">
+
+    <!-- sixth sec -->
+
+    <section class="sixth">
+
+        <div class="sixth-header">
+            <h2>Our Best Selling Tour Packages</h2>
+            <p>
+                Discover the tours everyone is talking about! From breathtaking landscapes to cultural hotspots, 
+                our best-selling packages promise incredible memories and seamless travel experiences.
+            </p>
+        </div>
+
+        <div class="package-grid">
+
+            <div class="package-card">
+                <img src="images/packages1.png" alt="">
+                <div class="package-content">
+                    <h3>Trivandrum 2 Day Packages</h3>
+                    <button>Know More</button>
+                </div>
+            </div>
+
+            <div class="package-card">
+                <img src="images/packages2.png" alt="">
+                <div class="package-content">
+                    <h3>Heritage Museum Tour</h3>
+                    <button>Know More</button>
+                </div>
+            </div>
+
+            <div class="package-card">
+                <img src="images/packages3.png" alt="">
+                <div class="package-content">
+                    <h3>Kovalam Beach Packages</h3>
+                    <button>Know More</button>
+                </div>
+            </div>
+
+            <div class="package-card">
+                <img src="images/packages4.png" alt="">
+                <div class="package-content">
+                    <h3>Alleppey Houseboat Packages</h3>
+                    <button>Know More</button>
+                </div>
+            </div>
+
+            <div class="package-card">
+                <img src="images/packages5.png" alt="">
+                <div class="package-content">
+                    <h3>Munnar 2 Day Packages</h3>
+                    <button>Know More</button>
+                </div>
+            </div>
+
+            <div class="package-card">
+                <img src="images/packages1.png" alt="">
+                <div class="package-content">
+                    <h3>Ponmudi 2 Day Packages</h3>
+                    <button>Know More</button>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- seventh  -->
+
+    <section class="seventh">
+        <div class="seventh-content">
+            <div class="left-text">
+                <h2>Ready To Plan <br>Your Journey?</h2>
+            </div>
+
+            <div class="right-text">
+                <p>Need Help Choosing the Right Package?<br>
+                Book a call with our support team for expert advice.</p>
+
+                <button class="call-btn">Book Call</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- eighth -->
+
+    <section class="eighth">
+
+        <h2 class="testimonial-title">What Our Client Said About Us</h2>
+
+        <div class="testimonial-nav">
+            <button class="nav-btn prev"><i class="bi bi-arrow-left"></i></button>
+            <button class="nav-btn next"><i class="bi bi-arrow-right"></i></button>
+        </div>
+
+        <div class="owl-carousel testimonial-carousel">
+
+            <!-- CARD 1 -->
+            <div class="testimonial-card active">
+                <div class="user-info">
+                    <img src="images/user1.jpg" alt="">
+                    <div>
+                        <h3 class="user-name">Amelia Joseph</h3>
+                        <p class="user-role">Chief Manager</p>
+                    </div>
+                </div>
+                <p class="testimonial-text">
+                    The entire experience was seamless—from booking to the final drop-off.
+                    The driver was friendly, and the car was clean and comfortable.”
+                </p>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="testimonial-card">
+                <div class="user-info">
+                    <img src="images/user2.jpg" alt="">
+                    <div>
+                        <h3 class="user-name">Jacob Joshua</h3>
+                        <p class="user-role">Chief Manager</p>
+                    </div>
+                </div>
+                <p class="testimonial-text">
+                    The entire experience was seamless—from booking to the final drop-off.
+                    The driver was friendly, and the car was clean and comfortable.”
+                </p>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="testimonial-card">
+                <div class="user-info">
+                    <img src="images/user3.jpg" alt="">
+                    <div>
+                        <h3 class="user-name">Jacob Joshua</h3>
+                        <p class="user-role">Chief Manager</p>
+                    </div>
+                </div>
+                <p class="testimonial-text">
+                    The entire experience was seamless—from booking to the final drop-off.
+                    The driver was friendly, and the car was clean and comfortable.”
+                </p>
+            </div>
+            <!-- CARD 1 -->
+            <div class="testimonial-card active">
+                <div class="user-info">
+                    <img src="images/user1.jpg" alt="">
+                    <div>
+                        <h3 class="user-name">Amelia Joseph</h3>
+                        <p class="user-role">Chief Manager</p>
+                    </div>
+                </div>
+                <p class="testimonial-text">
+                    The entire experience was seamless—from booking to the final drop-off.
+                    The driver was friendly, and the car was clean and comfortable.”
+                </p>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="testimonial-card">
+                <div class="user-info">
+                    <img src="images/user2.jpg" alt="">
+                    <div>
+                        <h3 class="user-name">Jacob Joshua</h3>
+                        <p class="user-role">Chief Manager</p>
+                    </div>
+                </div>
+                <p class="testimonial-text">
+                    The entire experience was seamless—from booking to the final drop-off.
+                    The driver was friendly, and the car was clean and comfortable.”
+                </p>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="testimonial-card">
+                <div class="user-info">
+                    <img src="images/user3.jpg" alt="">
+                    <div>
+                        <h3 class="user-name">Jacob Joshua</h3>
+                        <p class="user-role">Chief Manager</p>
+                    </div>
+                </div>
+                <p class="testimonial-text">
+                    The entire experience was seamless—from booking to the final drop-off.
+                    The driver was friendly, and the car was clean and comfortable.”
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ninth  -->
+    
+    <section class="nineth">
+        <div class="contact-container">
+
+            <p class="get-started">Get Started</p>
+
+            <h1 class="contact-title">
+                Get in touch with us.<br>
+                We're here to assist you.
+            </h1>
+
+            <form class="contact-form">
+                <div class="form-row">
+                    <input type="text" placeholder="Your Name">
+                    <input type="email" placeholder="Email Address">
+                    <input type="text" placeholder="Phone Number (optional)">
+                </div>
+
+                <textarea placeholder="Message"></textarea>
+
+                <button type="submit" class="submit-btn">
+                    Leave us a Message →
+                </button>
+            </form>
+
+        </div>
+    </section>
+
+
+    <!-- footer  -->
+
+
+    <section class="cont-info-footer">
+        <img src="images/contact-info-bg.png" alt="Background pattern" class="contact-info-bg-image">
+        <div class="contact-info-content">
+            <div class="contact-info-text">
+                <p class="contact-info-title">Contact Info</p>
+                <h2 class="contact-info-heading">We are always happy to assist you</h2>
+            </div>
+            <div class="contact-details-group">
+                <div class="contact-detail">
+                    <p class="detail-label">Email Address</p>
+                    <div class="separator"></div>
+                    <p class="detail-value help-email">help@info.com</p>
+                    <p class="detail-hours">Assistance hours:<br>Monday - Friday 6 am to 8 pm EST</p>
+                </div>
+                <div class="contact-detail">
+                    <p class="detail-label">Number</p>
+                    <div class="separator"></div>
+                    <p class="detail-value help-number">(808) 998-34256</p>
+                    <p class="detail-hours">Assistance hours:<br>Monday - Friday 6 am to 8 pm EST</p>
+                </div>
+            </div>
+        </div>
+    </section>
+<footer class="main-footer">
+    <div class="newsletter-section">
+        <div class="newsletter-content">
+            <div class="newsletter-text">
+                <h3 class="newsletter-heading">Subcribe to our Newsletter</h3>
+                <p class="newsletter-description">Sign up for our newsletter and never miss out on exciting travel deals, tour packages, and updates from our team</p>
+            </div>
+            <div class="newsletter-form-container">
+                <input type="email" placeholder="Enter your email" class="email-input">
+                <button class="subscribe-button">Subscribe</button>
+            </div>
+        </div>
+        <a href="#top" class="back-to-top" aria-label="Back to top">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"  xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 8L17 13L7 13L12 8Z" fill="white"/>
+            </svg>
+        </a>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="footer-content">
+            <div class="footer-logo">LOGO</div>
+
+            <div class="footer-links-social">
+                <nav class="footer-nav">
+                    <a href="about.html">About US</a>
+                    <span class="pipe">|</span>
+                    <a href="packages.html">Tour packages</a>
+                    <span class="pipe">|</span>
+                    <a href="gallery.html">Gallery</a>
+                    <span class="pipe">|</span>
+                    <a href="contact.html">Contact Us</a>
+                </nav>
+
+                <div class="social-icons">
+                    <a href="#" class="social-icon facebook" aria-label="Facebook">F</a>
+                    <a href="#" class="social-icon twitter" aria-label="Twitter">t</a>
+                    <a href="#" class="social-icon linkedin" aria-label="LinkedIn">in</a>
+                    <a href="#" class="social-icon instagram" aria-label="Instagram">o</a>
+                </div>
+            </div>
+
+            <hr class="footer-separator">
+
+            <div class="footer-copyright-policy">
+                <p class="copyright-text">Travelling! Copyright © 2025. All Rights Reserved.</p>
+                <a href="#" class="privacy-policy">privacy policy</a>
+            </div>
+        </div>
+    </div>
+
+</footer>
+
+
+
+</section>
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- Owl Carousel JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+
+<!-- Bootstrap -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Your Custom JS -->
+<script src="styles/js/index.js"></script>
+
+    
+</body>
+</html>
